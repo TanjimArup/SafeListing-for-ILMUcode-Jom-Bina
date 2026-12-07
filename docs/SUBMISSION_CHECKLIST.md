@@ -10,7 +10,7 @@
 
 | Deliverable | Status | Verification / Location |
 | --- | --- | --- |
-| **Live Product Link** | Deployed | [https://safelisting.vercel.app](https://safelisting.vercel.app) |
+| **Live Product Link** | Deployed | [https://safelisting-flagship-v3-alpha.vercel.app](https://safelisting-flagship-v3-alpha.vercel.app) |
 | **GitHub Repository** | Ready | Active repository with build-week commits (1–7 Dec 2026) and passing CI checks |
 | **2-Minute Demo Video** | Checklist Item | Record walkthrough of live verification + TermsGuard comparison |
 | **Who It's For + Proof of Use** | Checklist Item | One-line summary of the renter/student user + screenshot, quote, or photo |

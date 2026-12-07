@@ -1,6 +1,6 @@
 # SafeListing — Codex handover
 
-Read `AGENTS.md`, `DESIGN.md`, `README.md`, `docs/DECISIONS.md`, `docs/HANDOFF.md` and `docs/WORKFLOW.md`. Canonical repo: https://github.com/IrtizaAziz/safelisting.
+Read `AGENTS.md`, `DESIGN.md`, `README.md`, `docs/DECISIONS.md`, `docs/HANDOFF.md` and `docs/WORKFLOW.md`. Canonical repo: https://github.com/TanjimArup/SafeListing-for-ILMUcode-Jom-Bina.
 
 ## Approved direction
 **SafeListing — AI-Powered Rental Trust & Property Passport**, built for **ILMUcode: Jom Bina** (1–8 December 2026). Independent, free, account-free rental verification tool for Malaysian university students and renters. Not a marketplace or affiliated with any property developer.

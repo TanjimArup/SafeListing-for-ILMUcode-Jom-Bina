@@ -4,9 +4,9 @@ All three tools should use the **same project directory** and Git history.
 
 ## One-time local setup (Windows PowerShell)
 ```powershell
-# Clone the existing renamed private repository
-git clone https://github.com/IrtizaAziz/safelisting.git
-cd safelisting
+# Clone the repository
+git clone https://github.com/TanjimArup/SafeListing-for-ILMUcode-Jom-Bina.git
+cd SafeListing-for-ILMUcode-Jom-Bina
 npm install
 npm run check
 npm run dev

@@ -1,8 +1,7 @@
 # SafeListing Deployment Architecture
 
-**Production URL:** [https://safelisting.vercel.app](https://safelisting.vercel.app)  
-**Fallback / Staging Alias:** [https://safelisting-flagship-v3.vercel.app](https://safelisting-flagship-v3.vercel.app)  
-**Project:** `safelisting-flagship-v3` (`prj_vDfxs97KPdn72RHoXhUtXaddwqVa`)
+**Production URL:** [https://safelisting-flagship-v3-alpha.vercel.app](https://safelisting-flagship-v3-alpha.vercel.app)  
+**Repository:** [https://github.com/TanjimArup/SafeListing-for-ILMUcode-Jom-Bina](https://github.com/TanjimArup/SafeListing-for-ILMUcode-Jom-Bina)
 
 ---
 

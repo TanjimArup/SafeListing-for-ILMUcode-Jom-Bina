@@ -31,7 +31,7 @@ export default function App() {
     <header className="sl-header">
       <a className="sl-brand" href="#main" aria-label="SafeListing home"><ShieldCheck size={25} aria-hidden="true" /> SafeListing</a>
       <div className="sl-header-actions">
-        <a className="sl-prototype-btn" href="https://safelisting.vercel.app/" target="_blank" rel="noreferrer">
+        <a className="sl-prototype-btn" href="https://safelisting-flagship-v3-alpha.vercel.app/" target="_blank" rel="noreferrer">
           <Play size={14} aria-hidden="true" /> Launch Prototype <ExternalLink size={12} aria-hidden="true" />
         </a>
         <span className="sl-status">ILMUcode: Jom Bina</span>
@@ -48,7 +48,7 @@ export default function App() {
           <p className="sl-context">Not a rental marketplace. Built as a practical verification tool during ILMUcode: Jom Bina.</p>
 
           <div className="sl-hero-actions">
-            <a className="sl-hero-btn-primary" href="https://safelisting.vercel.app/" target="_blank" rel="noreferrer">
+            <a className="sl-hero-btn-primary" href="https://safelisting-flagship-v3-alpha.vercel.app/" target="_blank" rel="noreferrer">
               <Play size={18} aria-hidden="true" /> Open Live Prototype (Vercel) <ExternalLink size={14} aria-hidden="true" />
             </a>
             <a className="sl-hero-btn-secondary" href="/prototype/#/" target="_blank" rel="noreferrer">
@@ -59,7 +59,7 @@ export default function App() {
 
         <aside className="sl-note" aria-label="Implementation status">
           <span className="sl-note-label">WORKING PROTOTYPE DEPLOYED</span>
-          <h2>Interactive Prototype Live<br />at safelisting.vercel.app</h2>
+          <h2>Interactive Prototype Live<br />at safelisting-flagship-v3-alpha.vercel.app</h2>
           <p>Experience the full rental trust workflow: verify sample listing credentials, compare advertisement terms with TermsGuard, and explore the Issuer Workspace.</p>
           <div className="sl-note-links">
             <a href="/prototype/#/verify/SL-2026-PJ-1208" target="_blank" rel="noreferrer">→ Verify Sample Listing (SL-2026-PJ-1208)</a>

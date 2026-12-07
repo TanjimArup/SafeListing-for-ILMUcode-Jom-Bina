@@ -12,7 +12,7 @@
   - Illustrative Issuer Workspace with ledger search/filtering, lifecycle inspector, and session-local draft preview.
 
 ## 10.2 ILMUcode: Jom Bina Submission Checklist (Due 8 Dec, 12pm)
-1. **Live link to working product:** `https://safelisting.vercel.app`
+1. **Live link to working product:** `https://safelisting-flagship-v3-alpha.vercel.app`
 2. **GitHub repository:** Updated with clean commits during 1–7 Dec 2026 and passing `npm run check`.
 3. **2-minute demo video:** Walkthrough of reference verification, copied-ad contradiction detection, and issuer ledger.
 4. **Target user & proof of use:** One-line summary of the student/renter user plus screenshot/quote/photo proof.

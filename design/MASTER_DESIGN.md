@@ -8,7 +8,7 @@
 
 **Design Owner:** SafeListing Design Team
 
-**Repository:** IrtizaAziz/safelisting · React 19, Vite, strict TypeScript
+**Repository:** TanjimArup/SafeListing-for-ILMUcode-Jom-Bina · React 19, Vite, strict TypeScript
 
 ## 1. Authority, vision and design principles
 

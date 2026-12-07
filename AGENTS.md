@@ -3,7 +3,7 @@
 > Canonical instructions for Codex, Antigravity, OpenDesign and human collaborators. One repository and source of truth.
 
 ## Approved identity and scope
-- **SafeListing — AI-Powered Rental Trust & Property Passport**. Repository/package: `safelisting`; https://github.com/IrtizaAziz/safelisting.
+- **SafeListing — AI-Powered Rental Trust & Property Passport**. Repository/package: `safelisting`; https://github.com/TanjimArup/SafeListing-for-ILMUcode-Jom-Bina.
 - Challenge: **ILMUcode: Jom Bina** (one-week student build challenge across Malaysia, 1–8 Dec 2026).
 - Independent, free, account-free tenant verification experience built for Malaysian university students and everyday renters checking rental listings before paying a deposit. Not a rental marketplace.
 - Core pillars: **ListingAuth** (issuer-reviewed, property-specific rental authorisations with expiry, amendment and revocation); **AI TermsGuard** (untrusted claim extraction, deterministic comparison against currently authorised terms); **HomeLedger Lite** (selected facts, provenance and controlled disclosure).

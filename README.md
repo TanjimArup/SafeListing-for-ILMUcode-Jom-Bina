@@ -2,7 +2,7 @@
 
 > **Built for:** ILMUcode: Jom Bina (One-Week Student Build Challenge · Malaysia)  
 > **Target Audience:** University students and everyday renters verifying listings before paying a deposit  
-> **Live Prototype:** [https://safelisting.vercel.app](https://safelisting.vercel.app)
+> **Live Prototype:** [https://safelisting-flagship-v3-alpha.vercel.app](https://safelisting-flagship-v3-alpha.vercel.app)
 
 ---
 
@@ -16,12 +16,12 @@ SafeListing provides an **account-free, 100% free verification portal** for rent
 
 ## Live Demos & Prototype Access
 
-* **Production Deployment:** [https://safelisting.vercel.app](https://safelisting.vercel.app)
+* **Production Deployment:** [https://safelisting-flagship-v3-alpha.vercel.app](https://safelisting-flagship-v3-alpha.vercel.app)
 * **Presentation QR Code:** [`safelisting-presentation-qr.png`](safelisting-presentation-qr.png) (links directly to the live prototype)
 * **Sample Verification Direct Links:**
-  * **Verified Current Listing:** [https://safelisting.vercel.app/verify/SL-2026-PJ-1208](https://safelisting.vercel.app/verify/SL-2026-PJ-1208)
-  * **Expired Listing Lifecycle:** [https://safelisting.vercel.app/verify/SL-2026-PJ-1208-SEP](https://safelisting.vercel.app/verify/SL-2026-PJ-1208-SEP)
-  * **Issuer Authority Workspace:** [https://safelisting.vercel.app/issuer?mode=sample](https://safelisting.vercel.app/issuer?mode=sample)
+  * **Verified Current Listing:** [https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208](https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208)
+  * **Expired Listing Lifecycle:** [https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208-SEP](https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208-SEP)
+  * **Issuer Authority Workspace:** [https://safelisting-flagship-v3-alpha.vercel.app/issuer?mode=sample](https://safelisting-flagship-v3-alpha.vercel.app/issuer?mode=sample)
 
 ---
 

@@ -2,7 +2,7 @@
 
 | Date | Decision | Rationale / Boundary | Status |
 | --- | --- | --- | --- |
-| 2026-10-21 | Use a single portable Git repo (`IrtizaAziz/safelisting`) | Prevent fragmented work and allow clean handoffs | Active |
+| 2026-10-21 | Use a single portable Git repo (`TanjimArup/SafeListing-for-ILMUcode-Jom-Bina`) | Prevent fragmented work and allow clean handoffs | Active |
 | 2026-10-21 | Use OpenDesign-compatible `DESIGN.md` at repository root | Consistent visual language across design tools | Active |
 | 2026-10-21 | Retain fictional mobility graph as isolated legacy reference | Do not portray route/barrier features as rental verification | Active |
 | 2026-10-21 | Subtitle: AI-Powered Rental Trust & Property Passport | Clear positioning for tenant-facing listing verification | Approved |

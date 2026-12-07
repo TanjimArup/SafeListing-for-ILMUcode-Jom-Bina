@@ -17,7 +17,7 @@
 | **Delivered Application** | Public landing overview (`src/App.tsx`), Flagship V3 interactive application (`/`, `/verify`, `/verify/{reference}`, `/issuer`), sample catalogue lookup (`SL-2026-PJ-1208`), rules-based ad claim extraction with editable candidates, deterministic rent/contact comparison, explicit unverified payment warning, and illustrative issuer ledger/lifecycle views. |
 | **Current Boundaries** | Sample catalogue properties, identities, and reviewer decisions are synthetic fixtures. No live land-registry lookup, production cryptographic signing backend, or bank-payee verification is connected. |
 | **Production Path** | Accountable issuer governance, authenticated JWS signing and key management, durable multi-instance revocation status, privacy controls, and optional model-powered OCR extraction. |
-| **Live Prototype** | [https://safelisting.vercel.app/](https://safelisting.vercel.app/) |
+| **Live Prototype** | [https://safelisting-flagship-v3-alpha.vercel.app/](https://safelisting-flagship-v3-alpha.vercel.app/) |
 
 SafeListing tackles a recurring rental-listing trust gap: students and renters frequently receive property offers through WhatsApp, Facebook Marketplace, or forwarded screenshots without an independent record against which to verify the details. The working prototype lets a visitor open an issuer statement, paste an outside advertisement, inspect and edit the extracted claims, and see a deterministic field-by-field comparison.
 

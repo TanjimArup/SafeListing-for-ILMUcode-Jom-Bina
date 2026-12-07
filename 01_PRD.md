@@ -3,7 +3,7 @@
 **Version:** 1.2 (functional-only) | **Date:** December 2026 (MYT) | **Status:** Functional requirements baseline  
 **Project:** SafeListing — AI-Powered Rental Listing Trust  
 **Competition:** ILMUcode: Jom Bina (One-Week Student Build Challenge · Malaysia)  
-**Repository:** https://github.com/IrtizaAziz/safelisting  
+**Repository:** https://github.com/TanjimArup/SafeListing-for-ILMUcode-Jom-Bina  
 **Deadline:** 8 December 2026, 12:00 PM MYT
 
 > **Functional requirements only.** This document governs the SafeListing prototype features and boundaries. `02_USER_FLOWS.md` specifies user journeys; `04_SCREENS_INTERACTIONS.md` specifies screen functionality, content and state handling. **Colours, fonts, visual style, layout patterns, motion, component appearance and responsive composition are deliberately not prescribed.** For detailed research and assurance boundaries see `SafeListing_Complete_Documentation.md`, especially Sections 04–06 and 10.
