@@ -17,7 +17,7 @@ SafeListing provides an **account-free, 100% free verification portal** for rent
 ## Live Demos & Prototype Access
 
 * **Production Deployment:** [https://safelisting-flagship-v3-alpha.vercel.app](https://safelisting-flagship-v3-alpha.vercel.app)
-* **Presentation QR Code:** [`safelisting-presentation-qr.png`](safelisting-presentation-qr.png) (links directly to the live prototype)
+* **Presentation QR Code:** [`safelisting-presentation-qr.png`](safelisting-presentation-qr.png) (scans directly to [`https://safelisting-flagship-v3-alpha.vercel.app/`](https://safelisting-flagship-v3-alpha.vercel.app/))
 * **Sample Verification Direct Links:**
   * **Verified Current Listing:** [https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208](https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208)
   * **Expired Listing Lifecycle:** [https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208-SEP](https://safelisting-flagship-v3-alpha.vercel.app/verify/SL-2026-PJ-1208-SEP)
